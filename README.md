@@ -15,4 +15,4 @@ Flags malformed blocks, missing text, nonpositive durations, overlaps and readin
 
 **25 USDC fixed** for a custom batch report: one CSV layout, your reading-speed threshold, a reproducible synthetic example and one revision. **75 USDC fixed** for a GitHub Actions check with a summary and configurable failure rules for one repository. Agree on scope, timing and payment before work starts. AI-assisted development.
 
-[Request a quote](../../issues/new?title=Caption%20workflow%20request) with your editor, desired output and approximate file count. Issues are public: do not upload unpublished scripts, private footage, keys or payment details.
+[Request a quote](https://github.com/yhuikzdtguioaert/caption-preflight/issues/new?title=Caption%20workflow%20request) with your editor, desired output and approximate file count. Issues are public: do not upload unpublished scripts, private footage, keys or payment details.
