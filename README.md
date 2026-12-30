@@ -13,6 +13,8 @@ Flags malformed blocks, missing text, nonpositive durations, overlaps and readin
 
 ## Need a custom export?
 
+[Preview a sample CSV report](sample-report.csv) based on the included synthetic clip. Block 2 starts at 1.9 seconds while the first subtitle stays on screen until 2.0 seconds. The spreadsheet shows both review items without copying the dialogue. This is an example of a custom report, not a CSV option in the free CLI.
+
 **25 USDC fixed** for a custom batch report: one CSV layout, your reading-speed threshold, a reproducible synthetic example and one revision. **75 USDC fixed** for a GitHub Actions check with a summary and configurable failure rules for one repository. Agree on scope, timing and payment before work starts. AI-assisted development.
 
 [Request a quote](https://github.com/yhuikzdtguioaert/caption-preflight/issues/new?title=Caption%20workflow%20request) with your editor, desired output and approximate file count. Issues are public: do not upload unpublished scripts, private footage, keys or payment details.
